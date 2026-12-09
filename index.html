@@ -3,18 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Thomas Saint Savin</title>
+    <title>Thomas de Saint Savin</title>
+    <meta name="description" content="Thomas de Saint Savin, engineering student at IMT Atlantique and Master MVA student at ENS Paris-Saclay. Applied mathematics, machine learning and quantitative finance.">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <nav>
         <div class="nav-container">
-            <div class="logo">TS</div>
+            <div class="logo">TdSS</div>
             <div class="nav-links">
-                <a href="#home">Home</a>
-                <a href="#about">About Me</a>
-                <a href="#projects">My Work</a>
-                <a href="#contact">Contact Me</a>
+                <a href="#about">About</a>
+                <a href="#education">Education</a>
+                <a href="#projects">Projects</a>
+                <a href="#experience">Experience</a>
+                <a href="#skills">Skills</a>
             </div>
             <a href="#contact" class="contact-btn">Contact</a>
         </div>
@@ -22,11 +24,15 @@
 
     <section id="home" class="hero">
         <div class="hero-content">
-            <p class="greeting">Hi, I'm Thomas Saint Savin </p>
-            <h1>Mathematics<br>& Machine learning Student</h1>
-            <p class="hero-description">Mathematical & Computational Engineering student at IMT Atlantique after a preparatory class (Maths & Physics) for competitive exam .<br>
-            Specialized in probabilities, statistics, and stochastic optimization and passionate about AI, numerical modeling, optimization, and statistics.<br>
-            <a href="#contact" class="cta-btn">Contact Me</a>
+            <p class="greeting">Hi, I'm Thomas de Saint Savin</p>
+            <h1>Applied Mathematics<br>& Machine Learning</h1>
+            <p class="hero-description">Engineering student in Mathematics and Computer Science at IMT Atlantique,<br>
+            and Master MVA student (Mathematics, Vision, Learning) at ENS Paris-Saclay.<br>
+            Probability, statistics, optimization, machine learning and quantitative finance.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="cta-btn">See my work</a>
+                <a href="CV_thomasdesaintsavin.pdf" target="_blank" class="cta-btn cta-light">Resume</a>
+            </div>
         </div>
     </section>
 
@@ -35,8 +41,50 @@
             <p class="section-label">Introduction</p>
             <h2>About Me</h2>
             <div class="about-content">
-                <p>I am currently studying Mathematical and Computational Engineering at IMT Atlantique, following a rigorous curriculum in Classe Préparatoire MP (Mathematics and Physics). My work focuses on the intersection of artificial intelligence, numerical modeling, and quantitative finance.</p>
-                <p>I specialize in optimization techniques, market finance, and algorithmic trading strategies. I combine advanced mathematical frameworks with computational methods to develop sophisticated financial models, structured products, and data-driven analytical tools for financial markets.</p>
+                <p>After a preparatory class in Mathematics and Physics (MP) at Collège Stanislas, I joined IMT Atlantique, where I study mathematics with a focus on statistics, together with computer science. I am now also following the Master MVA (Mathematics, Vision, Learning) at ENS Paris-Saclay.</p>
+                <p>I like problems where rigorous mathematics meets computation: statistical modeling with few data, optimization, machine learning, robotics, and quantitative finance, from option pricing to systematic trading strategies.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="education">
+        <div class="container">
+            <p class="section-label">Background</p>
+            <h2>Education</h2>
+            <div class="entries">
+                <div class="entry">
+                    <div class="entry-head">
+                        <h3>Master MVA (Mathematics, Vision, Learning)</h3>
+                        <span class="entry-date">2026 - 2027</span>
+                    </div>
+                    <p class="entry-place">ENS Paris-Saclay, France</p>
+                </div>
+                <div class="entry">
+                    <div class="entry-head">
+                        <h3>M.Eng. in Mathematics (Statistics focus) & Computer Science</h3>
+                        <span class="entry-date">2024 - 2027</span>
+                    </div>
+                    <p class="entry-place">IMT Atlantique, Nantes, France</p>
+                    <ul>
+                        <li>Ranked 5/380 in Mathematics (1st year), 3rd/65 in Optimization (2nd year)</li>
+                        <li>Main coursework: probability, numerical methods, stochastic analysis, financial markets</li>
+                        <li>Academic exchange in Vietnam (Spring 2026): quantitative methods, data science</li>
+                    </ul>
+                </div>
+                <div class="entry">
+                    <div class="entry-head">
+                        <h3>Preparatory Class (Mathematics and Physics, MP)</h3>
+                        <span class="entry-date">2023 - 2024</span>
+                    </div>
+                    <p class="entry-place">Collège Stanislas, Paris, France</p>
+                </div>
+                <div class="entry">
+                    <div class="entry-head">
+                        <h3>French Baccalaureate & Preparatory Class (MP)</h3>
+                        <span class="entry-date">2020 - 2023</span>
+                    </div>
+                    <p class="entry-place">Institution Sainte Marie d'Antony, France</p>
+                </div>
             </div>
         </div>
     </section>
@@ -44,41 +92,126 @@
     <section id="projects">
         <div class="container">
             <p class="section-label">Portfolio</p>
-            <h2>My Work</h2>
+            <h2>Projects</h2>
             <div class="projects-list">
+                <a href="https://github.com/Gautier2Marsac/Projet-robotics-convopt" target="_blank" class="project-item">
+                    <span class="project-tag">Master MVA, Robotics · 2026</span>
+                    <h3>Motion Planning with Graphs of Convex Sets</h3>
+                    <p>Study and reproduction of GCS (Marcucci et al.), which plans smooth, collision-free trajectories with convex optimization. Extensions to waypoints: passing through them without stopping, choosing the visiting order (Held-Karp), and time windows. Python, Drake, MOSEK.</p>
+                    <span class="arrow">→</span>
+                </a>
+                <a href="https://github.com/thomasdesaintsavin/Humanoid-challenge-" target="_blank" class="project-item">
+                    <span class="project-tag">Robot learning · 2026</span>
+                    <h3>Action-Conditioned Video Prediction from Phone Videos</h3>
+                    <p>Small world model that predicts the next video frame from the current frame and the state of my hand, trained on 40 phone videos (MediaPipe hand tracking, ArUco registration) and tested on unseen start positions. Python, PyTorch.</p>
+                    <span class="arrow">→</span>
+                </a>
                 <a href="https://github.com/thomasdesaintsavin/coastal-erosion-prediction" target="_blank" class="project-item">
+                    <span class="project-tag">Applied machine learning · 2026</span>
                     <h3>Predictive Modeling of Rare Events</h3>
-                    <p>Machine Learning pipeline with feature selection (LASSO, pseudo-R²) and anti-overfitting strategies for rare event prediction.</p>
+                    <p>Feature selection pipeline over 70+ variables using correlation, pseudo-R² and LASSO, keeping 15 predictors with LOOCV, to predict coastal rockfalls from weather and sea indicators. R.</p>
+                    <span class="arrow">→</span>
+                </a>
+                <a href="https://github.com/thomasdesaintsavin/MultiFactor-Quant-Strategy" target="_blank" class="project-item">
+                    <span class="project-tag">Quantitative finance · 2025</span>
+                    <h3>Multi-Factor Quant Strategy</h3>
+                    <p>Systematic multi-factor trading strategy combining alpha generation, portfolio optimization and risk control, backtested on QuantConnect. Python, LEAN API.</p>
                     <span class="arrow">→</span>
                 </a>
                 <a href="https://github.com/thomasdesaintsavin/projet-croissance-education" target="_blank" class="project-item">
-                    <h3>Education & Economic Growth</h3>
-                    <p>Econometric analysis examining the relationship between education investment and long-term economic development.</p>
+                    <span class="project-tag">Econometrics · 2025</span>
+                    <h3>Education and Economic Growth</h3>
+                    <p>Fixed-effects panel regression on 132 countries to estimate the impact of education and literacy on GDP growth, using World Bank data.</p>
                     <span class="arrow">→</span>
                 </a>
+                <div class="project-item project-static">
+                    <span class="project-tag">Machine learning · 2025</span>
+                    <h3>End-to-End ML Pipeline</h3>
+                    <p>Development and fine-tuning of several models (KNN, SVM, CNN) on structured data tasks, with a focus on generalization, optimization and interpretability. PyTorch, TensorFlow, pandas, scikit-learn.</p>
+                </div>
                 <a href="https://github.com/thomasdesaintsavin/black-scholes-pricing" target="_blank" class="project-item">
+                    <span class="project-tag">Quantitative finance</span>
                     <h3>Black-Scholes Pricing</h3>
-                    <p>Python implementation of option pricing models with comprehensive Greeks visualization and sensitivity analysis.</p>
+                    <p>Option pricing with closed-form formulas, Greeks, Monte Carlo, implied volatility and a Streamlit app showing the volatility smile from Yahoo Finance data. Python.</p>
                     <span class="arrow">→</span>
                 </a>
             </div>
             <div class="cv-section">
-                <a href="https://github.com/thomasdesaintsavin/thomasdesaintsavin.github.io/raw/main/CV_thomasdesaintsavin.pdf" target="_blank" class="cv-btn">View My Resume</a>
+                <a href="CV_thomasdesaintsavin.pdf" target="_blank" class="cv-btn">View my resume</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience">
+        <div class="container">
+            <p class="section-label">Experience</p>
+            <h2>Experience</h2>
+            <div class="entries">
+                <div class="entry">
+                    <div class="entry-head">
+                        <h3>AI Lead, Kryptosphere</h3>
+                        <span class="entry-date">2024 - present</span>
+                    </div>
+                    <p class="entry-place">France</p>
+                    <ul>
+                        <li>Led AI and machine learning workshops and contributed to the technical projects of the team.</li>
+                    </ul>
+                </div>
+                <div class="entry">
+                    <div class="entry-head">
+                        <h3>Analyst Intern, Public Finance Center</h3>
+                        <span class="entry-date">Spring 2023</span>
+                    </div>
+                    <p class="entry-place">France</p>
+                    <ul>
+                        <li>Assisted the taxation department in analyzing inheritance and property tax declarations, checking data consistency and computing taxable amounts.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <p class="section-label">Toolbox</p>
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Programming</h3>
+                    <p>Python (PyTorch, TensorFlow), R (ggplot2, glmnet), Java, MATLAB, SQL, LaTeX, Git, Cloud, Excel</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Languages</h3>
+                    <p>French (native), English (C1), Spanish (A2), Mandarin (A1)</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Certifications</h3>
+                    <p>Bloomberg Market Concepts, IBM LLMs, IBM RAG</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Activities</h3>
+                    <p>Vice President of Finance Consulting Atlantic, Student Union member (500+ students), chess, game theory and decision-making under uncertainty (poker)</p>
+                </div>
             </div>
         </div>
     </section>
 
     <section id="contact">
         <div class="container">
-            <p class="section-label">Get In Touch</p>
+            <p class="section-label">Get in touch</p>
             <h2>Contact Me</h2>
             <div class="contact-links">
-                <a href="https://github.com/thomasdesaintsavin" target="_blank" class="contact-link">GitHub</a>
+                <a href="mailto:thomas.desaintsavin@gmail.com" class="contact-link">Email</a>
                 <a href="https://linkedin.com/in/thomas-d-b157832a1" target="_blank" class="contact-link">LinkedIn</a>
-                <a href="/cdn-cgi/l/email-protection#b6c2ded9dbd7c598d2d3c5d7dfd8c2c5d7c0dfd8f6d1dbd7dfda98d5d9db" class="contact-link">Email</a>
+                <a href="https://github.com/thomasdesaintsavin" target="_blank" class="contact-link">GitHub</a>
             </div>
         </div>
     </section>
 
     <footer>
-        <p>© 2025 Thomas de Saint Savin — Al
+        <p>© 2026 Thomas de Saint Savin</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -321,4 +321,121 @@ footer {
     .contact-links {
         flex-direction: column;
     }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Hero buttons */
+.hero-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.cta-light {
+    background: #fff;
+    color: #0a0a0a;
+}
+
+.cta-light:hover {
+    background: #e0e0e0;
+}
+
+/* Education and experience entries */
+#experience {
+    background: #0f0f0f;
+}
+
+.entries {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.entry {
+    border-left: 2px solid #333;
+    padding: 0.3rem 0 0.3rem 1.5rem;
+}
+
+.entry-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.entry h3 {
+    font-size: 1.2rem;
+    color: #fff;
+}
+
+.entry-date {
+    color: #666;
+    font-size: 0.95rem;
+    white-space: nowrap;
+}
+
+.entry-place {
+    color: #999;
+    margin: 0.2rem 0 0.6rem;
+}
+
+.entry ul {
+    list-style: none;
+}
+
+.entry li {
+    color: #bbb;
+    padding-left: 1.2rem;
+    position: relative;
+    margin-bottom: 0.3rem;
+}
+
+.entry li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #555;
+}
+
+/* Project tags */
+.project-tag {
+    display: inline-block;
+    font-size: 0.8rem;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 0.6rem;
+}
+
+.project-static:hover {
+    transform: none;
+}
+
+/* Skills */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.skill-card {
+    background: #0f0f0f;
+    border: 1px solid #222;
+    border-radius: 16px;
+    padding: 1.5rem;
+}
+
+.skill-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.6rem;
+}
+
+.skill-card p {
+    color: #999;
+    line-height: 1.7;
 }

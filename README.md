@@ -6,13 +6,18 @@ Live site: https://thomasdesaintsavin.github.io
 
 ## Content
 
-- **About**: background (MP preparatory class, IMT Atlantique) and main interests: probability, statistics, optimization, machine learning and quantitative finance.
-- **Projects**: short descriptions with links to the repositories:
+- **About**: background (MP preparatory class, IMT Atlantique, Master MVA at ENS Paris-Saclay) and main interests.
+- **Education**: Master MVA, IMT Atlantique, preparatory classes.
+- **Projects**: short descriptions with links to the repositories, including:
+  - [Motion planning with Graphs of Convex Sets](https://github.com/Gautier2Marsac/Projet-robotics-convopt) (Master MVA)
+  - [Action-conditioned video prediction](https://github.com/thomasdesaintsavin/Humanoid-challenge-)
   - [Coastal erosion prediction](https://github.com/thomasdesaintsavin/coastal-erosion-prediction)
+  - [Multi-factor quant strategy](https://github.com/thomasdesaintsavin/MultiFactor-Quant-Strategy)
   - [Education and economic growth](https://github.com/thomasdesaintsavin/projet-croissance-education)
   - [Black-Scholes pricing](https://github.com/thomasdesaintsavin/black-scholes-pricing)
+- **Experience** and **Skills**, taken from the resume.
 - **Resume**: [CV_thomasdesaintsavin.pdf](CV_thomasdesaintsavin.pdf)
-- **Contact**: GitHub, LinkedIn and email.
+- **Contact**: email, LinkedIn and GitHub.
 
 ## Files
 
@@ -20,7 +25,7 @@ Live site: https://thomasdesaintsavin.github.io
 | --- | --- |
 | `index.html` | Page structure and content |
 | `style.css` | Layout and styling |
-| `script.js` | Small interactions (navigation) |
+| `script.js` | Smooth scrolling for the navigation links |
 | `CV_thomasdesaintsavin.pdf` | Resume |
 
 ## Run locally
