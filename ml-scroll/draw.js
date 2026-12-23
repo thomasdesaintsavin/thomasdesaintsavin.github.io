@@ -24,5 +24,7 @@ function kit(g,t,st,end){
   // mat : f(i,j) → [couleur, opacité, texte?, couleur du texte?]
   o.mat=(x,y,s,n,m,f)=>{for(let i=0;i<n;i++)for(let j=0;j<m;j++){const r=f(i,j);if(!r)continue;o.op(r[1],()=>o.box(x+j*s+1,y+i*s+1,s-2,s-2,r[0],3));if(r[2]!=null)o.txt(r[2],x+j*s+s/2,y+i*s+s/2+1,Math.min(14,s*.36),r[3]||C.ink,600)}};
   o.vec=(x,y,n,c,seed,s=14)=>{for(let i=0;i<n;i++){o.box(x+i*s,y,s-2,s-2,C.up,2);o.op(.25+.75*rnd(seed+i),()=>o.box(x+i*s,y,s-2,s-2,c,2))}};
-  o.piege=()=>{o.box(110,18,140,32,C.v,16);o.txt('Le piège',180,35,15,C.bg,700)};
+  // texte sur plusieurs lignes, renvoie la hauteur utilisée
+  o.para=(s,x,y,W,z,c,w=400,al='left',lh=1.12)=>{const L=[];let l='';for(const q of s.split(' ')){const n=l?l+' '+q:q;if(o.w(n,z,w)>W&&l){L.push(l);l=q}else l=n}L.push(l);L.forEach((q,i)=>o.txt(q,x,y+i*z*lh,z,c,w,al));return L.length*z*lh};
+  o.piege=()=>{o.box(110,18,140,32,C.v,16);o.txt('Watch out',180,35,15,C.bg,700)};
   return o}
