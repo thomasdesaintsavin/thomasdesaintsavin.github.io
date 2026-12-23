@@ -31,7 +31,7 @@ function add(v){const e=document.createElement('section');e.className='vid';
  const it={v,e,cv:e.querySelector('canvas'),tex:[],seek:e.querySelector('.seek')},st=e.querySelector('.stage');
  const tx=(l,o)=>{const d=document.createElement('div');d.className='tex';if(window.katex)katex.render(l,d,{throwOnError:false});st.append(d);it.tex.push({d,...o})};
  for(const[k0,k1,y,l,z,f=0]of SCENES[v.scene].tex)if(v.k.includes(k0))tx(l,{y,z,a:v.S[k0]+f*(v.S[k0+1]-v.S[k0]),b:Math.min(v.S[k1]-.3,v.c1-.2)});
- if(v.tex)tx(v.tex,{y:395,z:27,a:v.c1+.9,b:1e9});
+ if(v.tex)tx(v.tex,{y:395,z:v.tex.length>46?21:27,a:v.c1+.9,b:1e9});
  st.onclick=toggle;it.seek.oninput=()=>{au.currentTime=clock=+it.seek.value;lastT=-1};
  e.querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>{sv.mark[v.id]=sv.mark[v.id]===b.dataset.e?null:b.dataset.e;save();marks()});
  e.querySelector('[data-f]').onclick=()=>notes(v);
@@ -56,7 +56,7 @@ const jump=id=>{was=false;dlg.close();enter(BY[id].theme,id)};
 const vids=l=>l.map((v,i)=>`<button class="lk" data-id="${v.id}"><i>${i+1}</i><span>${v.title}</span><em>${sv.mark[v.id]==='review'?'Review':sv.mark[v.id]==='ok'?'Got it':sv.seen[v.id]?'Watched':''}</em></button>`).join('');
 const wire=()=>dlg.querySelectorAll('[data-id]').forEach(b=>b.onclick=()=>jump(b.dataset.id));
 $('#tt').onclick=()=>{const t=THEMES[mode];if(t){sheet(`<h3>${t.name}</h3>${vids(of(mode))}<h4>Coming next</h4>${t.plan.map(x=>`<div class="lk"><span>${x}</span></div>`).join('')}`)}else sheet(`<h3>All videos</h3>${vids(pool())}`);wire()};
-function notes(v){const n=NOTES[v.scene];sheet(`<h3>${v.title}</h3><p>${n.idea}</p><div class="f"></div><h4>Strengths</h4><ul>${n.pro.map(x=>`<li>${x}</li>`).join('')}</ul><h4>Limits</h4><ul>${n.con.map(x=>`<li>${x}</li>`).join('')}</ul><h4>Interview question</h4><p><b>${n.q[0]}</b><br>${n.q[1]}</p><h4>Related</h4>${n.links.map(([id,x])=>`<button class="lk" data-id="${id}"><span><b>${BY[id].title}</b><br>${x}</span></button>`).join('')}`);
+function notes(v){const n=NOTES[v.scene];sheet(`<h3>${v.title}</h3><p>${n.idea}</p><div class="f"></div><h4>Strengths</h4><ul>${n.pro.map(x=>`<li>${x}</li>`).join('')}</ul><h4>Limits</h4><ul>${n.con.map(x=>`<li>${x}</li>`).join('')}</ul><h4>Interview question</h4><p><b>${n.q[0]}</b><br>${n.q[1]}</p>${n.src?`<h4>Paper</h4><p><a href="https://arxiv.org/abs/${n.src[1]}" target="_blank" rel="noopener">${n.src[0]}</a></p>`:''}<h4>Related</h4>${n.links.map(([id,x])=>`<button class="lk" data-id="${id}"><span><b>${BY[id].title}</b>${x?`<br>${x}`:""}</span></button>`).join('')}`);
  if(window.katex)katex.render(n.f,dlg.querySelector('.f'),{throwOnError:false});wire()}
 
 /* ---------- dessin ---------- */
