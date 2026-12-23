@@ -2,7 +2,7 @@
 const BLOCKS=[
 ['Frontier','#ff8fa3',[
  ['jepa','JEPA','M4 12a5 5 0 1 0 10 0a5 5 0 1 0-10 0M14 12h6M17 9l3 3-3 3','EB-JEPA: the open library|Hierarchical latent planning|Value-guided planning|Var-JEPA: a probabilistic view|JEPA for audio|JEPA for language: LLM-JEPA, StepJEPA|JEPA for 3D and point clouds|JEPA for medical data|Physics-informed JEPA|How to probe a JEPA|Code a mini JEPA'],
- ['world-models','World models','M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0M3 12h18M12 3c4 5 4 13 0 18M12 3c-4 5-4 13 0 18','What is a world model?|Ha and Schmidhuber|PlaNet and the RSSM|Dreamer v1 to v3|MuZero|TD-MPC2|IRIS and DIAMOND|DINO-WM|LeWorldModel|Hierarchical latent planning|Genie|Cosmos|GAIA for driving|Sora: simulator or not?|Pixels vs latents|Compounding errors|Planning: CEM and MPPI|Object-centric world models|How to evaluate them'],
+ ['world-models','World models','M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0M3 12h18M12 3c4 5 4 13 0 18M12 3c-4 5-4 13 0 18','Marble and explicit 3D worlds|World-action models|Object-centric world models|Value-guided planning|Variable-length world models|World models for LLM agents|Dyna and the classics|Code a mini world model'],
  ['reasoning','Reasoning and RL for LLMs','M5 19l5-6 4 3 6-10M15 6h5v5','Chain of thought|Verifiable rewards|GRPO|Dr. GRPO and DAPO|RLOO|Process reward models|The DeepSeek-R1 recipe|Test-time compute|Reward hacking|Rubric rewards|On-policy distillation|Agentic RL'],
  ['vla','Robot foundation models','M7 20h10M12 20v-6M12 14L6 9l4-5M6 9h.01M10 4h5','Action chunking (ACT)|Diffusion Policy|RT-1 and RT-2|OpenVLA|π0 and flow matching|FAST action tokens|GR00T|World models for robots|Robot datasets|Evaluation']]],
 ['Transformers and LLMs','#8fd0ff',[

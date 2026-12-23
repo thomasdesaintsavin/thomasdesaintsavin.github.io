@@ -31,7 +31,7 @@ function add(v){const e=document.createElement('section');e.className='vid';
  const it={v,e,cv:e.querySelector('canvas'),tex:[],seek:e.querySelector('.seek')},st=e.querySelector('.stage');
  const tx=(l,o)=>{const d=document.createElement('div');d.className='tex';if(window.katex)katex.render(l,d,{throwOnError:false});st.append(d);it.tex.push({d,...o})};
  for(const[k0,k1,y,l,z,f=0]of SCENES[v.scene].tex)if(v.k.includes(k0))tx(l,{y,z,a:v.S[k0]+f*(v.S[k0+1]-v.S[k0]),b:Math.min(v.S[k1]-.3,v.c1-.2)});
- if(v.tex)tx(v.tex,{y:395,z:v.tex.length>46?21:27,a:v.c1+.9,b:1e9});
+ if(v.tex)tx(v.tex,{y:395,z:v.tex.length>43?21:27,a:v.c1+.9,b:1e9});
  st.onclick=toggle;it.seek.oninput=()=>{au.currentTime=clock=+it.seek.value;lastT=-1};
  e.querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>{sv.mark[v.id]=sv.mark[v.id]===b.dataset.e?null:b.dataset.e;save();marks()});
  e.querySelector('[data-f]').onclick=()=>notes(v);
