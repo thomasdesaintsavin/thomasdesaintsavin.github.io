@@ -10,10 +10,9 @@ let mode=null,cur=null,items=[],last=null,on=false,blobs={},clock=0,lastT=-1,las
 
 /* ---------- accueil ---------- */
 function home(){const rev=DATA.filter(v=>sv.mark[v.id]==='review').length;
- const card=t=>{const n=of(t.id).length,s=of(t.id).filter(v=>sv.seen[v.id]).length;return n?`<button class="card on" style="--c:${t.color}" data-t="${t.id}">${ic(t.icon)}<b>${t.name}</b><small>${n} videos, ${s} watched</small><div class="bar"><i style="width:${s/n*100}%"></i></div></button>`:`<button class="card" style="--c:${t.color}" data-p="${t.id}">${ic(t.icon)}<b>${t.name}</b><small>Coming soon</small></button>`};
+ const card=t=>{const n=of(t.id).length,s=of(t.id).filter(v=>sv.seen[v.id]).length;return n?`<button class="card on" style="--c:${t.color}" data-t="${t.id}">${ic(t.icon)}<b>${t.name}</b><small>${n} videos${s?`, ${s} watched`:''}</small><div class="bar"><i style="width:${s/n*100}%"></i></div></button>`:`<button class="card" style="--c:${t.color}" data-p="${t.id}">${ic(t.icon)}<b>${t.name}</b><small>Coming soon</small></button>`};
  $('#hc').innerHTML=`<button class="go" data-t="shuffle"><span><b>Shuffle everything</b>${DATA.length} videos, all themes mixed</span>${ic('M3 7h4l10 10h4M3 17h4l3-3M14 10l3-3h4M18 4l3 3-3 3M18 14l3 3-3 3')}</button>${rev?`<button class="rev" data-t="review">Review later <span>${rev}</span></button>`:''}`+
- `<h2>Ready to watch</h2><div class="grid">${Object.values(THEMES).filter(t=>of(t.id).length).map(card).join('')}</div>`+
- BLOCKS.map(([b,,ts])=>{const l=ts.map(x=>THEMES[x[0]]).filter(t=>!of(t.id).length);return l.length?`<h2>${b}</h2><div class="grid">${l.map(card).join('')}</div>`:''}).join('');
+ BLOCKS.map(([b,,ts])=>{const l=ts.map(x=>THEMES[x[0]]);return l.length?`<h2>${b}</h2><div class="grid">${l.map(card).join('')}</div>`:''}).join('');
  $('#hc').querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>enter(b.dataset.t));
  $('#hc').querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{const t=THEMES[b.dataset.p];sheet(`<h3>${t.name}</h3><p>Planned videos</p><div style="margin-top:12px">${t.plan.map((x,i)=>`<div class="lk"><i>${i+1}</i><span>${x}</span></div>`).join('')}</div>`)})}
 function leave(){au.pause();cur=null;items.forEach(i=>io.unobserve(i.e));items=[];feed.innerHTML='';mode=null;$('#watch').hidden=true;$('#home').hidden=false;home()}
