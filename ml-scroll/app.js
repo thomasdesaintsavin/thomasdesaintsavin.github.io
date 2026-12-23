@@ -66,7 +66,7 @@ function render(it,t){const c=it.cv,w=c.clientWidth,h=c.clientHeight,d=Math.min(
  const o=kit(g,t,v.S.slice(0,10),v.S[10]),{op,para,txt,box}=o;
  op(1-E(t,v.c0-.3,.3),()=>{ // intro : thème, titre, sujet
   g.save();g.translate(28,70);g.scale(3,3);g.strokeStyle=T.color;g.lineWidth=1.8;g.lineCap=g.lineJoin='round';g.stroke(new Path2D(T.icon));g.restore();
-  txt(T.name,28,182,20,T.color,600,'left');const H=para(v.title,28,226,310,42,C.ink,300);op(E(t,1.2,.6),()=>para(v.hook,28,226+H+10,300,21,C.dim,400,'left',1.3))});
+  txt(T.name,28,182,20,T.color,600,'left');const H=para(v.title,28,226,310,v.title.split(' ').some(q=>q.length>14)?36:42,C.ink,300);op(E(t,1.2,.6),()=>para(v.hook,28,226+H+10,300,21,C.dim,400,'left',1.3))});
  const m=Math.min(E(t,v.c0,.35),1-E(t,v.c1-.25,.25));if(m>.002){g.save();g.globalAlpha=m;SCENES[v.scene].draw(o);g.restore()}
  op(E(t,v.c1,.35),()=>{ // conclusion : l'essentiel
   box(28,40,122,34,C.v,17);txt('Remember',89,58,18,C.bg,700);let y=128;v.recap.forEach((r,i)=>op(E(t,v.c1+.3+i*.55,.5),()=>{g.save();box(28,y-15,8,30,[C.q,C.k,C.v][i],4);y+=para(r,50,y,285,27,C.ink,500,'left',1.2)+22;g.restore()}))});
